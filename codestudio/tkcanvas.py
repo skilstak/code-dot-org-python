@@ -151,5 +151,5 @@ class _Sprite():
 
 def subimage(base, l, t, r, b):
     image = tk.PhotoImage()
-    image._tk.call(image, 'copy', base, '-from', l, t, r, b, '-to', 0, 0)
+    image.tk.call(image, 'copy', base, '-from', l, t, r, b, '-to', 0, 0)
     return image
